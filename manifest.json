@@ -1,6 +1,6 @@
 {
   "name": "Smart PowerMeter",
-  "version": "20261127",
+  "version": "20261201",
   "builds": [
     {
       "chipFamily": "ESP32",
